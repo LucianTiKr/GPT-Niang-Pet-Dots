@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "release": "1.0.0",
+  "id": "gpt-niang-elegant",
+  "displayName": "GPT 娘",
+  "description": "白发紫瞳的大头柔线 Q 版小龙娘",
+  "asset": "assets/gpt-niang-v2.png",
+  "spriteVersionNumber": 2,
+  "width": 1536,
+  "height": 2288,
+  "sha256": "b2f58cf114b97e8346f04a71a39f21a83f63b5af72ebc1cc088cb6143efc9b83"
+}
